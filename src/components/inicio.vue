@@ -14,11 +14,5 @@ const router = useRouter()
         <button @click="router.push('/contacto')" class="cta-button">Contáctanos</button>
       </div>
     </div>
-
-    <nav aria-label="Enlaces rápidos" class="quick-links">
-      <a href="#servicios">Servicios</a>
-      <a href="#proyectos">Proyectos</a>
-      <a href="#clientes">Clientes</a>
-    </nav>
   </header>
 </template>
